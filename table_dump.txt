@@ -1,0 +1,942 @@
+--- Table 0 Row 0 Cell 0 ---
+2nd FEB DIARY
+Work Summary
+On the first day of my internship at MindMatrix under the domain of Android App Development using Generative AI, I attended the orientation session. The mentors provided an overview of the company, its mission, work culture, and ongoing projects. I was introduced to the internship structure, expectations, tools to be used, and the role of Generative AI in Android application development. This session helped me understand the workflow and objectives of the internship.
+
+Learnings / Outcomes
+I learned about the structure and functioning of MindMatrix, the scope of Android development integrated with Generative AI, and the expectations during the internship period. I gained clarity on how AI tools can support mobile app development and understood the workflow that will be followed in upcoming sessions.
+
+Hours Worked
+5.0 Hours
+
+Blockers / Risks
+No blockers were faced on the first day. The session was introductory and focused on orientation and understanding the internship process.
+
+Skills Used Android Studio Kotlin
+--- Table 0 Row 0 Cell 1 ---
+3rd FEB DIARY
+Work Summary
+On this day, I continued participating in the internship orientation program conducted by MindMatrix. The session focused on familiarizing interns with organizational policies, development practices, and an introduction to Android application development supported by Generative AI. I was guided through the internship workflow, communication channels, and expectations for project participation. This helped strengthen my understanding of how the internship activities will be carried out.
+
+Learnings / Outcomes
+I gained a better understanding of the internship structure, collaboration methods, and the importance of AI tools in modern Android development. The session improved my awareness of development practices and prepared me for upcoming technical tasks and assignments.
+
+Hours Worked
+6.0 Hours
+
+Blockers / Risks
+No issues or blockers were encountered. The day was dedicated to orientation and information sharing.
+
+Skills Used
+Android Studio Kotlin
+--- Table 1 Row 0 Cell 0 ---
+4th FEB DIARY
+Work Summary
+On this day, I attended a session focused on understanding the Google Software Developer profile. The mentors explained the skills, qualifications, and responsibilities expected from developers working in large tech companies like Google. The discussion included required technical competencies, problem- solving abilities, portfolio building, and best practices for preparing a professional developer profile. This session helped me understand industry expectations and how to align my learning during the internship.
+
+
+Reference Links (optional)
+https://developers.google.com, https://careers.google.com/
+
+Learnings / Outcomes
+I learned about the technical and professional skills needed to build a strong software developer profile, including coding proficiency, project experience, and communication skills. I also gained insights into preparing resumes, maintaining developer portfolios, and understanding industry hiring expectations.
+Hours Worked
+6.5. Hours
+
+Blockers / Risks
+No blockers were faced during the session. The learning process was smooth and informative.\
+
+Skills Used Android Studio Kotlin
+--- Table 1 Row 0 Cell 1 ---
+5th Feb Dairy
+Work Summary
+On this day, I participated in another session related to understanding the Google Software Developer role. The discussion expanded on the competencies required for software development careers, focusing on coding standards, project exposure, and continuous learning. The mentors highlighted the importance of problem-solving skills, technical adaptability, and maintaining an updated developer profile to meet industry expectations. This session reinforced my understanding of career preparation in the software development field.
+
+Reference Links (optional)
+https://developers.google.com,
+https://careers.google.com/how-we-hire/
+
+Learnings / Outcomes
+I strengthened my understanding of the qualities expected from professional developers and the steps needed to improve my technical profile. I learned about skill development strategies, building practical experience, and preparing for future technical roles through structured learning.
+Hours Worked
+5.5 Hours
+
+
+Blockers / Risks
+No blockers were encountered. The session was informative and completed without difficulties.
+
+Skills Used
+Android Studio Kotlin
+--- Table 2 Row 0 Cell 0 ---
+6th FEB DIARY
+
+Work Summary
+On this day, I attended a session focused on building and optimizing a professional LinkedIn profile. The mentors explained the importance of maintaining an online professional presence and guided us through profile sections such as headline, summary, skills, and project listings. We also discussed networking strategies, connecting with professionals, and showcasing technical achievements related to Android development and Generative AI. This session helped me understand how to present my skills effectively in a professional platform.
+
+Reference Links (optional)
+https://www.linkedin.com,
+https://www.linkedin.com/help/linkedin/
+
+Learnings / Outcomes
+I learned how to structure and improve my LinkedIn profile to reflect my technical skills and internship experience. I also gained knowledge about professional networking, personal branding, and the importance of maintaining an updated digital portfolio for career opportunities.
+
+Hours Worked
+5.0 Hours
+
+Blockers / Risks
+No blockers were faced during the session. The learning process was smooth and informative..
+
+Skills Used Android Studio Kotlin
+--- Table 2 Row 0 Cell 1 ---
+9th Feb Dairy
+Work Summary
+On this day, I attended an orientation session introducing Salesforce and its role in modern business and application ecosystems. The mentors provided an overview of the Salesforce platform, its core features, and how cloud-based CRM solutions are used in industry. The session covered basic concepts, potential use cases, and how knowledge of such platforms can complement software and Android development practices. This helped broaden my understanding of enterprise technologies.
+
+Reference Links (optional)
+https://www.salesforce.com,
+https://trailhead.salesforce.com/
+
+Learnings / Outcomes
+I gained introductory knowledge about Salesforce, cloud-based platforms, and their applications in managing customer data and workflows. The session expanded my awareness of enterprise tools and how they integrate with software development environments.
+Hours Worked
+7.0 Hours
+
+
+Blockers / Risks
+No blockers were faced. The session was informational and completed smoothly.
+
+Skills Used
+Android Studio Kotlin
+--- Table 3 Row 0 Cell 0 ---
+10th FEB Dairy
+Work Summary
+On this day, I participated in a session focused on exploring Salesforce Trailhead as part of the internship learning activities. The mentors introduced the Trailhead platform and demonstrated how to use its learning modules, hands-on exercises, and badges to build knowledge in Salesforce technologies. I navigated through the platform, understood its structure, and explored beginner learning paths. This session helped me become familiar with self-paced technical learning using industry-recognized resources.
+
+Reference Links (optional)
+https://trailhead.salesforce.com/
+
+Learnings / Outcomes
+I learned how to access and utilize Salesforce Trailhead for structured learning, track progress through modules, and gain certifications or badges. The session improved my understanding of self-learning platforms and their importance in developing technical and professional skills.
+Hours Worked
+8.0 Hours
+
+
+Blockers / Risks
+No blockers were encountered. The session progressed smoothly with guided exploration of the platform.
+
+Skills Used Android Studio Kotlin
+--- Table 3 Row 0 Cell 1 ---
+11th FEB Dairy
+Work Summary
+On this day, I attended a guided session on Salesforce Trailhead where we explored learning modules related to the Agentforce Champion 2026 track. The mentors demonstrated how to navigate advanced content, understand agent- based automation concepts, and complete structured learning paths within the platform. The session emphasized practical exposure through interactive modules and highlighted how Trailhead achievements contribute to professional growth. This activity helped deepen my familiarity with Salesforce learning ecosystems.
+
+Reference Links (optional)
+https://trailhead.salesforce.com/
+https://www.salesforce.com/agentforce/
+
+Learnings / Outcomes
+I gained exposure to the Agentforce Champion learning track and understood how guided modules can develop knowledge in automation, cloud tools, and enterprise workflows. I also improved my ability to use Trailhead as a structured platform for skill enhancement and progress tracking.
+Hours Worked
+5.5 Hours
+
+Blockers / Risks
+No blockers were encountered during the session. The activities were completed smoothly with mentor guidance.
+
+Skills Used
+Android Studio Kotlin
+--- Table 4 Row 0 Cell 0 ---
+12th FEB Dairy
+Work Summary
+On this day, I participated in a hands-on session on Salesforce Trailhead as part of the Agentforce Champion 2026 learning track. The session focused on completing specific modules to earn badges and accumulate points through quizzes and practical exercises. I worked on guided learning paths, explored agent-based automation concepts, and tracked progress within the Trailhead platform. This activity encouraged active learning and practical understanding of Salesforce tools.
+
+Reference Links (optional)
+https://trailhead.salesforce.com/
+
+Learnings / Outcomes
+I learned how to complete Trailhead modules effectively, earn badges, and gain points by successfully finishing assessments and challenges. The session enhanced my understanding of Salesforce features, agent-based solutions, and structured self- learning methods. It also improved my confidence in navigating enterprise learning platforms.
+Hours Worked
+5.0 Hours
+
+
+Blockers / Risks
+No blockers were encountered. All modules and activities were completed successfully with proper guidance.
+
+Skills Used
+Android Studio Kotlin
+--- Table 4 Row 0 Cell 1 ---
+13th FEB Dairy
+Work Summary
+On this day, I continued working on the Salesforce Trailhead platform under the Agentforce Champion 2026 track. The session involved completing additional modules, attempting quizzes, and earning badges by successfully finishing the assigned challenges. I explored more concepts related to Salesforce features and agent-driven solutions while monitoring my learning progress and points earned. The session encouraged consistent engagement with structured technical content.
+
+Reference Links (optional)
+https://trailhead.salesforce.com/
+
+Learnings / Outcomes
+I strengthened my understanding of Salesforce tools by completing interactive modules and assessments. I also learned the importance of continuous skill development through certified learning paths and how earning badges reflects practical knowledge and dedication.
+Hours Worked
+6.5 Hours
+
+
+Blockers / Risks
+No issues were faced during the session. The learning activities were completed smoothly.
+
+Skills Used Android Studio Kotlin
+--- Table 5 Row 0 Cell 0 ---
+16th FEB Dairy
+Work Summary
+On this day, I attended a session introducing Android Studio as the official IDE for Android application development. The mentor explained its features, interface components, and the importance of Android Studio in building, testing, and debugging mobile applications. We were given an overview of the development environment and its role in Android app creation.
+
+Reference Links
+https://developer.android.com/studio
+
+Learnings / Outcomes
+I understood the purpose of Android Studio and its main components such as the layout editor, code editor, emulator, and Gradle build system. This session gave me foundational knowledge about the Android development environment.
+
+Hours Worked
+5.0 Hours
+
+Blockers / Risks
+No blockers were encountered during the introductory session.
+
+Skills Used
+Android Studio Kotlin
+--- Table 5 Row 0 Cell 1 ---
+17th FEB Dairy
+Work Summary
+On this day, the session focused on exploring the tools and features available in Android Studio. We examined the project structure, activity lifecycle basics, SDK manager, and AVD (Android Virtual Device) manager. The mentor demonstrated how different tools assist developers during app development.
+
+Reference Links
+https://developer.android.com/studio/features
+
+Learnings / Outcomes
+I learned about project organization, Gradle build files, SDK configuration, and emulator setup. This session improved my understanding of how Android Studio manages application development processes.
+
+Hours Worked
+5.5 Hours
+
+
+Blockers / Risks
+No issues were faced during the session.
+
+Skills Used Android Studio Kotlin
+--- Table 6 Row 0 Cell 0 ---
+18th FEB Dairy
+Work Summary
+On this day, we performed the installation of Android Studio on our systems. The mentor guided us through downloading the IDE, setting up the required SDK components, and configuring the environment variables. We ensured that all necessary dependencies were properly installed.
+
+Reference Links
+https://developer.android.com/studio/install
+
+Learnings / Outcomes
+I gained hands-on experience in installing Android Studio and configuring the Android SDK. I understood system requirements and the steps required to successfully set up the development environment.
+
+Hours Worked
+4.0 Hours
+
+Blockers / Risks
+Minor setup clarifications were addressed, and the installation was completed successfully.
+
+Skills Used
+Android Studio Kotlin
+--- Table 6 Row 0 Cell 1 ---
+19th FEB Dairy
+Work Summary
+On this day, after completing installation, we configured the Android Emulator using the AVD Manager and created a basic Android project. The mentor demonstrated how to run the default application on the virtual device to verify the setup.
+
+Reference Links
+https://developer.android.com/studio/run/emulator
+
+Learnings / Outcomes
+I learned how to create a new Android project, configure a virtual device, and execute the application successfully. This session marked the beginning of practical Android development.
+
+Hours Worked
+5.0 Hours
+
+
+Blockers / Risks
+No major blockers were encountered.No issues were faced during the session.
+
+Skills Used Android Studio Kotlin
+--- Table 7 Row 0 Cell 0 ---
+20th FEB Dairy
+Work Summary
+On this day, the session focused on understanding the Android project structure and basic layout design. We explored folders such as java, res, and manifest files, and understood the purpose of XML layout files in designing user interfaces.
+
+Reference Links
+https://developer.android.com/guide
+
+Learnings / Outcomes
+I gained clarity on Android project architecture and the role of different files in app development. I also learned the basics of UI design using XML layouts.
+
+Hours Worked
+5.5 Hours
+
+
+Blockers / Risks
+No blockers were faced during this session.
+
+Skills Used Android Studio Kotlin
+--- Table 7 Row 0 Cell 1 ---
+23rd FEB Dairy
+Work Summary
+On this day, I worked on setting up the Android Studio environment completely and created my first Android application. After verifying the SDK configuration and emulator setup, I created a new project using the Empty Activity template. The mentor guided us through configuring the project name, package structure, and minimum SDK version. We successfully built and ran the default application on the Android Emulator to test the setup.
+
+Reference Links
+https://developer.android.com/studio
+https://developer.android.com/guide/components/activities/intro- activities
+
+Learnings / Outcomes
+I gained practical experience in initializing a new Android project and understanding the basic project configuration process. I learned how to select templates, configure Gradle settings, and execute the application on a virtual device. This session strengthened my confidence in starting Android app development independently.
+
+Hours Worked
+6.0 Hours
+
+
+Blockers / Risks
+No major blockers were encountered. The setup and execution process was completed successfully with guidance.
+
+Skills Used
+Android Studio Kotlin
+--- Table 8 Row 0 Cell 0 ---
+24th FEB Dairy
+Work Summary
+The session focused on Jetpack Compose layout concepts and Kotlin fundamentals. I practiced composable functions such as Text, Image, Column, Row, and Box. I worked on arranging UI elements using alignment, padding, and spacer modifiers. I started building the Business Card App project in Android Studio as the major task. I implemented styling features like font size, font weight, image clipping, and background colors. Additionally, I reviewed Kotlin theoretical concepts and practiced conditions and nullability in Kotlin Playground. The session emphasized completing code labs and ADK tasks before the next meeting.
+
+
+
+Learnings / Outcomes *
+Understood	Jetpack	Compose	basics	and	UI	layout structuring.
+Learned to build a Business Card App independently.
+Gained	clarity	on	spacing,	padding,	and	alignment techniques.
+Improved	understanding	of	Kotlin	fundamentals	like conditions and nullability.
+Enhanced confidence in using Android Studio for UI development.
+
+Hours Worked
+5.0 Hours
+
+
+Blockers / Risks
+No major blockers were encountered during this task. Initially
+
+Skills Used Android Studio Kotlin
+--- Table 8 Row 0 Cell 1 ---
+25th FEB Dairy
+Work Description
+Today, I worked on understanding and implementing the Dice Roll project as part of my Android App Development training. The main concept of this project was to simulate a dice roll using an Android application. I used six different dice images, each representing one face of the dice (1 to 6). The application was designed in such a way that when the user clicks a button, the dice image changes randomly to another face. I implemented the logic using Kotlin to generate a random number and map it to the corresponding dice image.
+
+Learnings
+This project helped me understand the practical implementation of event handling and UI updates in Android applications. I learned how to use Kotlin logic to generate random values and apply conditions to update images dynamically. Working with multiple image resources improved my understanding of resource management in Android.
+
+Hours Worked
+5.0 Hours
+
+
+Blockers
+No major blockers were encountered during this task. Initially
+
+Links & References
+https://kotlinlang.org/docs/home.html https://developer.android.com/compose
+
+Skills Applied
+Android Studio
+Kotlinsuccessfully with guidance.
+--- Table 9 Row 0 Cell 0 ---
+26th FEB Dairy
+What I Worked On – Work Summary
+Today, I continued with the previous Android App Development session and worked on the next assigned task related to the ongoing project. I revised the earlier concepts and ensured that the previous implementation was functioning correctly. After that, I proceeded with the new task provided, which involved extending the existing application and improving its functionality.
+The task required applying previously learned concepts such as Kotlin logic, UI structuring, and handling user interactions. I carefully followed the instructions and implemented the required changes in Android Studio. This helped me strengthen my understanding of project flow and incremental development. Overall, the session focused on building consistency in development and gradually enhancing the application step by step.
+
+Hours Worked
+5.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com
+https://developer.android.com/jetpack/compose
+
+Learnings / Outcomes
+This session helped me understand the importance of continuing and improving an existing project rather than starting from scratch. I learned how small enhancements contribute to building a complete Android application. Revising previous concepts improved my confidence in Kotlin programming and Jetpack Compose UI handling.
+
+Blockers / Risks
+No major blockers were faced during this session. Some parts required careful attention to ensure proper implementation,
+
+Skills Used
+Android App Development Kotlin Programming
+Jetpack Compose
+--- Table 9 Row 0 Cell 1 ---
+27th FEB Dairy
+What I Worked On – Work Summary
+Today, I completed two important sessions in Android App Development. First, I worked on building a Tip Calculator App using Kotlin and Jetpack Compose. In this project, I implemented user input handling, calculated the tip amount based on percentage selection, and displayed the final result dynamically on the screen. I applied concepts such as state management, composable functions, and conditional logic.
+
+Hours Worked
+6.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/jetpack/compose https://developer.android.com/training/testing https://kotlinlang.org
+
+Learnings / Outcomes
+Through the Tip Calculator project, I learned how to handle user inputs, perform calculations dynamically, and update the UI based on state changes. Reviewing automated testing concepts helped me understand the importance of validating app functionality before deployment. 
+
+Blockers / Risks
+Managing state updates and ensuring correct tip calculations required careful testing. Minor UI alignment adjustments were needed in the ArtSpace App, but they were resolved through practice.
+
+Skills Used
+Android Studio
+Kotlin Programming
+--- Table 10 Row 0 Cell 0 ---
+2nd Mar Dairy
+Work Description
+Today’s session focused on completing the Calculator Code Lab as part of Android App Development training. I learned how to design and build a basic calculator application using Kotlin and Jetpack Compose. The session covered creating a structured user interface with number buttons (0–9), operator buttons (+, −, ×, ÷), and a display section to show user input and results as Row and Column and applied proper spacing and alignment techniques. I implemented button click handling logic to capture user input and perform arithmetic calculations. The session also emphasized managing application state to ensure that the calculator updates results correctly after each operation. I tested the application to verify that all operations were working accurately.
+
+Learnings
+Through this session, I gained deeper knowledge of how interactive Android applications are built. I learned how to combine UI components with logical operations to create a fully functional calculator. I understood how state management plays an important role in updating the screen dynamically after each button click..
+Hours Worked
+5.0 Hours
+
+Blockers
+No major blockers were faced during this session. However, handling multiple operations and ensuring correct calculation
+
+Links & References
+https://developer.android.com
+https://developer.android.com/jetpack/compose https://kotlinlang.org
+
+Skills Applied
+Android Studio Kotlin
+--- Table 10 Row 0 Cell 1 ---
+3rd Mar Dairy
+Work Description
+Today, I learned about implementing Material Theme in Jetpack Compose and understood how themes help maintain consistent design, colors typography, and styling across an Android application. I practiced applying Material Design principles to improve the visual structure of the app. I also explored simple animations in Jetpack Compose, learning how to add motion and transitions to UI components to enhance user interaction and experience Additionally, I studied accessibility testing, understanding how to design apps that are inclusive and usable for all users, including those with disabilities I learned basic practices to ensure proper content descriptions and accessibility support within the app
+
+Learnings
+Gained understanding of Material Theming in Jetpack Compose. Learned to implement simple Ul animations. Improved awareness of accessibility standards in Android apps - Enhanced overall UI/UX design understanding.
+
+Hours Worked
+5.0 Hours
+
+Blockers
+No major blockers were faced during this session. However, handling multiple operations and ensuring correct calculation
+
+Links & References
+https://lms.mindmatrix.io/
+
+Skills Applied
+Android Studio UI/UX
+Kotlin Programming
+--- Table 11 Row 0 Cell 0 ---
+4th Mar 2026
+What I Worked On – Work Summary
+Today’s session focused on building a simple Superhero Catalog application using Kotlin. The objective of this task was to practice basic Kotlin programming concepts while organizing and displaying structured data. I created a catalog that stores information about different superheroes, including their name, powers, and mission details.
+During the session, I used data classes, lists, and functions to structure and manage the superhero data. I learned how to store multiple superhero objects in a list and display their details in a clear and readable format. This task helped me understand how Kotlin handles structured data and how information can be organized effectively within an application.
+Additionally, I focused on making the output structured and readable, which reflects accessibility-friendly design practices. The exercise also helped me improve my logical thinking and coding structure while working with collections and functions.
+
+Hours Worked
+5.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+Through this session, I gained practical experience working with Kotlin data classes, lists, and functions. I learned how to organize multiple data objects and present them in a structured way. This exercise improved my understanding of object-oriented programming concepts in Kotlin.
+
+Blockers / Risks
+No major blockers were faced during this session. Initially,
+
+Skills Used
+Kotlin Programming Data Classes
+--- Table 11 Row 0 Cell 1 ---
+5th Mar Dairy
+What I Worked On – Work Summary Today’s session continued the Superhero Catalog project using Kotlin from the previous session. The instructor explained each part of the task in detail and guided us through the structure of the program. I reviewed the previously written code and improved my understanding of how data classes, lists, and functions are used to organize and manage superhero information in a structured way.
+During the session, the tasks involved defining a data class to represent superhero attributes such as name, powers, and mission details. Multiple superhero objects were created and stored inside a list, which allowed the program to manage several entries efficiently. I also learned how functions are used to retrieve and display superhero information in a clean and readable format. The instructor emphasized writing organized code and maintaining proper formatting to improve readability and maintainability.
+
+Hours Worked
+5.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+Through this session, I gained a deeper understanding of Kotlin programming concepts such as data classes, collections, and functions. Reviewing the Superhero Catalog project helped me understand how structured data is created and managed within a program.
+
+Blockers / Risks
+There were no major blockers during tShis session.
+--- Table 12 Row 0 Cell 0 ---
+6th Mar 2026
+What I Worked On – Work Summary
+Today I continued the Superhero Catalog project using Kotlin, building on the concepts learned in the previous session. I reviewed the previously implemented code and focused on understanding how the data class, list of superhero objects, and functions interact to form the complete catalog program. The instructor explained each step of the task in detail, including how superhero attributes are defined, stored, and retrieved within the application.
+During the session, I practiced organizing superhero data using Kotlin collections and displaying the information in a structured format. I also explored how functions are used to manage data operations and improve code readability. The explanation of program flow helped me understand how each component contributes to the final output. This activity strengthened my understanding of writing structured Kotlin programs and managing multiple data objects within a simple application.
+
+Hours Worked
+6.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+Through this session, I developed a better understanding of how data classes and lists are used to represent structured information in Kotlin. I learned how to organize multiple objects within a program and display their attributes clearly. The session also improved my understanding of functions and how they help manage program logic efficiently.
+Reviewing the code step-by-step helped me understand how structured programming improves code readability and maintainability. This activity strengthened my logical thinking skills and improved my confidence in working with Kotlin 
+
+Blockers / Risks
+No major blockers were faced during this session. Initially,
+
+Skills Used
+Kotlin Programming Data Classes
+--- Table 12 Row 0 Cell 1 ---
+9th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on reviewing all the sessions that were conducted previously in the Android App Development training. The instructor provided a recap of the concepts learned in earlier sessions, including Kotlin fundamentals, Jetpack Compose layouts, and the practice projects completed during the course. Each topic was briefly explained again to ensure that all participants clearly understood the workflow and purpose of the tasks.
+During the session, the instructor also assigned us to complete all the pending tasks and code labs that were covered in the training sessions. These tasks included practicing the implemented projects, reviewing the code, and ensuring that each application runs correctly in Android Studio. The objective of this session was to reinforce previously learned concepts and encourage independent practice.
+
+Hours Worked
+5.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+This session helped me revise and consolidate the knowledge gained from earlier training sessions. Reviewing the topics improved my understanding of Kotlin programming concepts and Jetpack Compose UI development. I also understood the importance of practicing code labs and projects regularly to strengthen programming skills.
+
+Blockers / Risks
+There were no major blockers during this session.
+
+
+Skills Used
+Kotlin Programming 
+Data Classes
+--- Table 13 Row 0 Cell 0 ---
+10th Mar 2026
+What I Worked On – Work Summary
+Attended a session on Front-End UI Development using Jetpack Compose as part of the Android App Development learning program. The session focused on understanding how to design and build user interfaces using Compose. Concepts such as composable functions, layout components, UI elements, and responsive design were discussed. Practical examples were demonstrated to show how Compose simplifies the process of creating modern and dynamic Android user interfaces.
+
+Hours Worked
+6.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+Learned the fundamentals of UI development using Jetpack Compose. Understood how composable functions are used to build UI components. Gained knowledge about layout structures and UI design principles in Android. Improved understanding of modern Android front-end development approaches.
+
+Blockers / Risks
+No major blockers were faced during this session.
+
+Skills Used
+Kotlin Programming Data Classes
+Android Studio
+Kotlin
+UI/UX
+--- Table 13 Row 0 Cell 1 ---
+11th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on developing a mini project using AI Studio as part of the Android App Development training. The instructor explained how AI Studio can be used to generate and assist in building application logic and UI components for Android projects. I learned the basic workflow of creating a small project using AI tools and preparing the generated code for integration with Android development.
+After generating the project structure, I imported and ran the project in Android Studio to test its functionality. The process included reviewing the generated code, checking dependencies, and ensuring that the application runs successfully in the development environment. 
+
+Hours Worked
+5.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com
+https://developer.android.com/studio
+
+Learnings / Outcomes
+Through this session, I learned how AI tools can assist in application development by generating project structures and code templates. I also gained practical experience in importing and running an AI-generated project in Android Studio.
+This session improved my understanding of integrating AI-generated code with Android development tools. It also helped me understand the importance of reviewing generated code, testing the application, and ensuring proper execution in the development environment.
+
+Blockers / Risks
+There were no major blockers during this session.
+
+Skills Used
+Kotlin Programming 
+Data Classes
+--- Table 14 Row 0 Cell 0 ---
+12th Mar 2026
+What I Worked On – Work Summary
+Today’s session focused on discussing and planning the front-end UI development for my Android side project. I worked on designing the initial user interface structure of the application using Jetpack Compose components.
+The discussion included organizing the UI layout for the main screens such as the Home screen, Task list screen, and Add Task screen. I experimented with Compose layout elements like Column, Row, Card, and Button to design a clean and user-friendly interface.
+In addition, I reviewed UI design ideas for my portfolio projects so that the applications have a consistent design style. The goal was to make the UI simple, responsive, and visually organized so users can interact with the application easily.
+
+Hours Worked
+6.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+https://developer.android.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+Through this activity, I improved my understanding of front-end UI design in Android using Jetpack Compose. I learned how layout components help structure screen elements and how Material Design guidelines can improve the visual appearance of an app.
+
+I also gained better knowledge of planning UI before implementing full application logic, which helps in building scalable Android applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin Programming Data Classes
+--- Table 14 Row 0 Cell 1 ---
+13th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on reviewing all the sessions that were conducted previously in the Android App Development training. The instructor provided a recap of the concepts learned in earlier sessions, including Kotlin fundamentals, Jetpack Compose layouts, and the practice projects completed during the course. Each topic was briefly explained again to ensure that all participants clearly understood the workflow and purpose of the tasks.
+During the session, the instructor also assigned us to complete all the pending tasks and code labs that were covered in the training sessions. These tasks included practicing the implemented projects, reviewing the code, and ensuring that each application runs correctly in Android Studio. The objective of this session was to reinforce previously learned concepts and encourage independent practice.
+
+Hours Worked
+5.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+This session helped me revise and consolidate the knowledge gained from earlier training sessions. Reviewing the topics improved my understanding of Kotlin programming concepts and Jetpack Compose UI development. I also understood the importance of practicing code labs and projects regularly to strengthen programming skills.
+
+Blockers / Risks
+There were no major blockers during tShis session.
+
+
+Skills Used
+Kotlin Programming 
+Data Classes
+--- Table 15 Row 0 Cell 0 ---
+14th Mar 2026
+What I Worked On – Work Summary
+Today I continued working on the front-end of my Smart Expense Tracker application. I focused on refining the UI screens created earlier and ensuring that the overall navigation flow between screens is clear. I reviewed the existing layouts and made improvements in alignment, spacing, and visual consistency across the interface.
+I also worked on structuring the UI so that users can easily move between the expense list and the add expense screen. The focus today was on polishing the interface and ensuring that the application screens are visually consistent and easy to navigate.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+https://developer.android.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+Today’s work helped me understand the importance of UI consistency and navigation flow when designing Android applications. Refining the interface improved my confidence in structuring Compose layouts and organizing application screens effectively.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+--- Table 15 Row 0 Cell 1 ---
+15th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on starting a mini project using AI Studio based on our own ideas. The instructor guided us to select any topic of our interest and begin developing a small Android application using AI-assisted tools. I explored different project ideas and finalized a concept for my mini project. After selecting the topic, I began planning the project structure and identifying the main features that will be included in the application.
+During the session, I started working on the initial setup of the project in AI Studio and explored how AI tools can assist in generating code and development ideas. 
+
+Hours Worked
+7.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com
+
+Learnings / Outcomes
+Through this session, I learned how to plan and initiate an Android mini project using AI-assisted development tools. I gained experience in selecting a project idea, defining application features, and preparing the basic structure of the project.
+This activity also helped me understand how AI tools can support the development process by generating code suggestions and project templates. It improved my ability to plan application development steps before starting the implementation.
+Blockers / Risks
+There were no major blockers during tShis session.
+
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+Save
+--- Table 16 Row 0 Cell 0 ---
+16th Mar 2026
+What I Worked On – Work Summary
+Today’s session focused on understanding the project scenarios and requirement analysis process used in software development. We were introduced to two project ideas: FinAI Matrix: Predictive Jetpack-Compose Neural Budgeting Engine and TalentMind: Workforce Analytics & KPI Intelligence System. The discussion helped us understand how real-world software projects are structured before development begins.
+During the session, I learned how Product Requirement Documents (PRD) play an important role in defining what the system should build. The session also explained the flow of requirements from Business Need → PRD → Use Cases & Models → Design Specification → Test Cases. This helped me understand how each stage contributes to building a well-structured software system.
+We also studied how to define Functional Requirements (FR) and Non-Functional Requirements (NFR), and how to create use cases, UML diagrams, and requirement models. These techniques help developers clearly understand the system scope before moving to the design and implementation phase.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+https://developer.android.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+Today’s work helped me understand the importance of UI consistency and navigation flow when designing Android applications. Refining the interface improved my confidence in structuring Compose layouts and organizing application screens effectively.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Software documentation
+Use case Modeling
+UML Concepts
+--- Table 16 Row 0 Cell 1 ---
+17th Mar 2026
+What I Worked On – Work Summary
+Today, I continued working on my mini project by implementing the core functionality and user interaction logic. After completing the UI design in the previous session, I focused on adding behavior to the application using Kotlin. I worked on handling button click events, capturing user inputs, and updating the UI dynamically based on user actions.
+
+I integrated the UI components with backend logic by writing functions and applying conditional statements to process inputs and generate appropriate outputs. I also explored how state management in Jetpack Compose works, ensuring that the UI automatically updates when data changes. Additionally, I tested different user interactions to verify that the application responds correctly and smoothly
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/jetpack/compose/state
+https://kotlinlang.org
+
+Learnings / Outcomes
+Through this session, I gained a better understanding of how to connect UI components with application logic. I learned how to handle user input, button actions, and dynamic UI updates using Jetpack Compose.
+
+I also improved my knowledge of Kotlin programming, especially in writing functions, using conditions, and managing application behavior. This session helped me understand how interactive Android applications are developed and how user actions trigger changes in the interface.
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kot;in
+Problem solving
+--- Table 16 Row 1 Cell 0 ---
+18th Mar 2026
+What I Worked On – Work Summary
+On this day, I continued my practical learning by implementing UI components using Jetpack Compose and strengthening my understanding of Android app architecture. The focus was on applying the theoretical concepts learned previously into actual UI development. I worked on creating different UI layouts using composable functions such as Column, Row, and Box, which help in structuring the user interface efficiently. I experimented with arranging elements, managing spacing, and aligning components to build visually structured screens. I also explored navigation concepts in Android applications, understanding how users move between different screens. This included studying how composable functions can be linked together to create a seamless user flow within the app. 
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+
+Learnings / Outcomes
+Successfully created UI layouts using Jetpack Compose components - Learned how to structure UI using Column, Row, and Box layouts - Gained understanding of navigation flow between screens - Explored how to integrate AI‑based responses into app UI - Improved understanding of UI alignment, spacing, and design consistency - Learned best practices for writing clean and modular Compose code - Strengthened problem‑solving skills in UI development
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining 
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+--- Table 16 Row 1 Cell 1 ---
+19th Mar 2026
+What I Worked On – Work Summary
+-Began working on assigned Google Cloud codelabs related to the AntiGravity framework. -Completed initial theoretical modules covering: -Agent-based modeling concepts -Overview of AntiGravity framework -Introduction to Gemini AI usage -Understood how AI tools can generate backend code (Python/Flask) with minimal manual effort.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://codelabs.developers.google.com/ https://ai.google.dev/
+
+Learnings / Outcomes
+-Gained conceptual understanding of agent-based AI systems. -Learned how Gemini AI can assist in development workflows.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining 
+
+Skills Used
+Intelligent Machines
+ Natural language processing
+--- Table 16 Row 2 Cell 0 ---
+20th Mar 2026
+
+What I Worked On – Work Summary
+-Continued working on remaining theoretical and guided codelabs. -Explored: --AntiGravity framework setup --AI-assisted code generation workflows --Basic project structures for AI-based applications -Prepared for final implementation by understanding required tools and APIs..
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://codelabs.developers.google.com/ https://cloud.google.com/
+https://.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+-Strengthened understanding of AI-assisted development pipelines. -Learned how multiple APIs and services integrate in cloud-based projects.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Intelligent Machines 
+Cloud access control
+--- Table 16 Row 2 Cell 1 ---
+23ST Mar 2026
+
+What I Worked On – Work Summary
+-Attended a session focused on understanding upcoming internship projects and their real-world relevance. -Explored the first project: SpendSense – Smart Expense Manager App, which focuses on tracking income, expenses, and financial insights. -Understood key components of the project including: -Expense tracking and categorization -Budget management and alerts -Analytics dashboards with charts (pie/bar graphs) -Local database integration using Room -Learned about system architecture using MVVM pattern (Model–View–ViewModel) and how data flows from UI to database. -Discussed application scope, target users, and future AI enhancements such as predictive analysis. -Understood project deliverables including wireframes, functional UI, APK, and documentation.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/ https://developer.android.com/jetpack/compose
+
+Learnings / Outcomes
+-Learned how real-world apps are structured from idea to implementation. -Understood importance of defining scope, features, and user flow before development. -Gained clarity on Android architecture (MVVM + Room database).
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Database Design 
+Android studio
+--- Table 17 Row 0 Cell 0 ---
+24th Mar 2026
+
+What I Worked On – Work Summary
+-Continued session on project insights focusing on the second project: -Employee Performance Tracker – Workforce Management App. -Understood how the app is designed to: -Track employee tasks and performance -Manage attendance and productivity metrics -Provide analytics dashboards for performance evaluation Learned about key features: --Employee profile management --Task assignment and status tracking --Performance rating system (quality, timeliness, communication, etc.) --Analytical insights (top performers, trends, charts) -Studied structured database schema involving entities like Employee, Task, Performance, and Attendance. -Understood project planning strategy using a 6-week development roadmap, including UI development, database integration, testing, and final deployment. -Learned how to divide roles within a team (UI, database, integration) and manage work efficiently.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/ 
+https://kotlinlang.org/
+
+Learnings / Outcomes
+-Learned how enterprise-level apps handle structured data and analytics. -Understood importance of modular development and role distribution in teams. -Gained clarity on building scalable and maintainable applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Database Design
+Android studio
+--- Table 17 Row 0 Cell 1 ---
+25ST Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on understanding the Android Activity Lifecycle and its role in building stable applications. -Studied the full lifecycle flow including:onCreate(), onStart(), onResume(),onPause(), onStop(), onDestroy() -Used Logcat logging to track lifecycle method execution in real time during different user actions such as: -Observed how configuration changes (like screen rotation) trigger activity destruction and recreation. -Identified the issue of state loss, where UI data resets when the activity is recreated. -Implemented a solution using rememberSaveable in Jetpack Compose to persist UI state across recompositions and configuration changes. -Understood how proper lifecycle handling and state management prevent crashes and ensure a smooth user experience.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/guide/components/activities/activity-lifecycle https://developer.android.com/jetpack/compose/state
+
+Learnings / Outcomes
+Gained a clear understanding of how Android manages app states internally. Learned how lifecycle mismanagement can lead to bugs and data loss. Understood practical state handling using rememberSaveable in Compose.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+--- Table 18 Row 0 Cell 0 ---
+26 th Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on implementing MVVM architecture in Jetpack Compose for a game-based Android application. -Refactored the application by moving all business logic (word generation, score handling, validation) from UI into a ViewModel. -Implemented StateFlow to manage UI state reactively using a single source of truth (GameUiState). -Applied unidirectional data flow: -UI → ViewModel → State → UI -Fixed input handling issues by properly using mutableStateOf for state updates. -Resolved UI inconsistencies such as incorrect word count display (0/10 issue). -Ensured dynamic UI updates based on user actions like submit and skip. -Improved separation of concerns between UI and logic for better scalability and maintainability.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-1
+
+Learnings / Outcomes
+-Learned how to structure Android apps using MVVM architecture. -Understood importance of a single source of truth for state management. -Gained experience with StateFlow for reactive UI updates. -Improved ability to build scalable and maintainable applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin
+ Android Studio 
+Data modeling
+--- Table 18 Row 0 Cell 1 ---
+27ST Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on understanding the Android Activity Lifecycle and its role in building stable applications. -Studied the full lifecycle flow including:onCreate(), onStart(), onResume(),onPause(), onStop(), onDestroy() -Used Logcat logging to track lifecycle method execution in real time during different user actions such as: -Observed how configuration changes (like screen rotation) trigger activity destruction and recreation. -Identified the issue of state loss, where UI data resets when the activity is recreated. -Implemented a solution using rememberSaveable in Jetpack Compose to persist UI state across recompositions and configuration changes. -Understood how proper lifecycle handling and state management prevent crashes and ensure a smooth user experience.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/guide/components/activities/activity-lifecycle https://developer.android.com/jetpack/compose/state
+
+Learnings / Outcomes
+Gained a clear understanding of how Android manages app states internally. Learned how lifecycle mismanagement can lead to bugs and data loss. Understood practical state handling using rememberSaveable in Compose.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+--- Table 19 Row 0 Cell 0 ---
+28 th Mar 2026
+
+What I Worked On – Work Summary
+-Continued working on unit testing for Android applications, focusing on defining a proper test strategy for ViewModel and StateFlow in the Unscramble app. -Implemented structured unit tests targeting ViewModel logic and reactive state updates using StateFlow. -Categorized test cases into three key scenarios: -Success path – correct behavior under valid inputs -Error path – handling invalid inputs and edge failures -Boundary cases – validating initial states and limit conditions -Understood how JUnit executes tests in isolation by creating a new instance for each test method, preventing shared state issues. -Used code coverage tools to analyze tested and untested parts of the application logic. -Reinforced the importance of writing tests alongside feature development for long-term application stability.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/codelabs/basic-android-kotlin-compose-test-viewmodel#0
+
+Learnings / Outcomes
+-Learned how to design a proper test strategy, not just write tests. -Gained deeper understanding of testing reactive state using StateFlow. -Understood the importance of test isolation and reliability. -Learned how code coverage helps identify gaps in testing. 
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin 
+Android Studio 
+Verification & Validations
+--- Table 19 Row 0 Cell 1 ---
+30 th Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on building a multi-screen Android application using Jetpack Compose. -Structured the application using MVVM architecture, with ViewModel managing UI state and business logic. -Applied unidirectional data flow by handling user interactions through callback functions instead of tightly coupling UI with navigation logic. -Managed back stack navigation to ensure smooth transitions between screens. -Implemented dynamic AppBar updates based on the current screen state. -Added cancel/reset functionality to clear user selections and restart the flow. -Integrated Android Intent system (ShareSheet) to allow users to share order details externally. -Tested application flow across multiple screens to ensure correct state propagation and navigation behavior.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-2#codelab
+
+Learnings / Outcomes
+-Learned how to implement multi-screen navigation in Compose. -Understood how ViewModel manages shared state across screens. -Gained experience with real-world app architecture (MVVM + navigation). -Learned how to integrate system-level features like Android intents for sharing data.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+Data Modeling
+--- Table 20 Row 0 Cell 0 ---
+2nd  Mar 2026
+
+What I Worked On – Work Summary
+-Implemented API integration in an Android app using Retrofit and kotlinx.serialization to fetch Mars rover data. -Configured internet permissions and built the data layer for network communication. -Used coroutines in ViewModel to perform asynchronous API calls without blocking the UI. -Managed UI states (Loading, Success, Error) to handle network responses effectively. -Updated Compose UI to react dynamically based on API results.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/codelabs/basic-android-kotlin-compose-getting-data-internet
+
+Learnings / Outcomes
+-Learned how to integrate external APIs into Android apps. -Understood asynchronous data fetching using coroutines. -Gained experience handling network states in UI. -Improved ability to build dynamic, data-driven applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin
+Android Studio 
+Data modeling

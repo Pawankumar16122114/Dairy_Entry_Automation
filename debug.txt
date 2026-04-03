@@ -1,0 +1,447 @@
+========== CELL BEGIN ==========
+13th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on reviewing all the sessions that were conducted previously in the Android App Development training. The instructor provided a recap of the concepts learned in earlier sessions, including Kotlin fundamentals, Jetpack Compose layouts, and the practice projects completed during the course. Each topic was briefly explained again to ensure that all participants clearly understood the workflow and purpose of the tasks.
+During the session, the instructor also assigned us to complete all the pending tasks and code labs that were covered in the training sessions. These tasks included practicing the implemented projects, reviewing the code, and ensuring that each application runs correctly in Android Studio. The objective of this session was to reinforce previously learned concepts and encourage independent practice.
+
+Hours Worked
+5.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+
+Learnings / Outcomes
+This session helped me revise and consolidate the knowledge gained from earlier training sessions. Reviewing the topics improved my understanding of Kotlin programming concepts and Jetpack Compose UI development. I also understood the importance of practicing code labs and projects regularly to strengthen programming skills.
+
+Blockers / Risks
+There were no major blockers during tShis session.
+
+
+Skills Used
+Kotlin 
+Data Classes
+Android Studio
+
+========== CELL BEGIN ==========
+14th Mar 2026
+What I Worked On – Work Summary
+Today I continued working on the front-end of my Smart Expense Tracker application. I focused on refining the UI screens created earlier and ensuring that the overall navigation flow between screens is clear. I reviewed the existing layouts and made improvements in alignment, spacing, and visual consistency across the interface.
+I also worked on structuring the UI so that users can easily move between the expense list and the add expense screen. The focus today was on polishing the interface and ensuring that the application screens are visually consistent and easy to navigate.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+https://developer.android.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+Today’s work helped me understand the importance of UI consistency and navigation flow when designing Android applications. Refining the interface improved my confidence in structuring Compose layouts and organizing application screens effectively.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+
+========== CELL BEGIN ==========
+15th Mar Dairy
+What I Worked On – Work Summary Today’s session focused on starting a mini project using AI Studio based on our own ideas. The instructor guided us to select any topic of our interest and begin developing a small Android application using AI-assisted tools. I explored different project ideas and finalized a concept for my mini project. After selecting the topic, I began planning the project structure and identifying the main features that will be included in the application.
+During the session, I started working on the initial setup of the project in AI Studio and explored how AI tools can assist in generating code and development ideas. 
+
+Hours Worked
+7.5 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com
+
+Learnings / Outcomes
+Through this session, I learned how to plan and initiate an Android mini project using AI-assisted development tools. I gained experience in selecting a project idea, defining application features, and preparing the basic structure of the project.
+This activity also helped me understand how AI tools can support the development process by generating code suggestions and project templates. It improved my ability to plan application development steps before starting the implementation.
+Blockers / Risks
+There were no major blockers during tShis session.
+
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+
+========== CELL BEGIN ==========
+16th Mar 2026
+What I Worked On – Work Summary
+Today’s session focused on understanding the project scenarios and requirement analysis process used in software development. We were introduced to two project ideas: FinAI Matrix: Predictive Jetpack-Compose Neural Budgeting Engine and TalentMind: Workforce Analytics & KPI Intelligence System. The discussion helped us understand how real-world software projects are structured before development begins.
+During the session, I learned how Product Requirement Documents (PRD) play an important role in defining what the system should build. The session also explained the flow of requirements from Business Need → PRD → Use Cases & Models → Design Specification → Test Cases. This helped me understand how each stage contributes to building a well-structured software system.
+We also studied how to define Functional Requirements (FR) and Non-Functional Requirements (NFR), and how to create use cases, UML diagrams, and requirement models. These techniques help developers clearly understand the system scope before moving to the design and implementation phase.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+https://developer.android.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+Today’s work helped me understand the importance of UI consistency and navigation flow when designing Android applications. Refining the interface improved my confidence in structuring Compose layouts and organizing application screens effectively.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Intelligence Machine
+Layout design
+Natural language processing
+
+========== CELL BEGIN ==========
+17th Mar 2026
+What I Worked On – Work Summary
+Today, I continued working on my mini project by implementing the core functionality and user interaction logic. After completing the UI design in the previous session, I focused on adding behavior to the application using Kotlin. I worked on handling button click events, capturing user inputs, and updating the UI dynamically based on user actions.
+
+I integrated the UI components with backend logic by writing functions and applying conditional statements to process inputs and generate appropriate outputs. I also explored how state management in Jetpack Compose works, ensuring that the UI automatically updates when data changes. Additionally, I tested different user interactions to verify that the application responds correctly and smoothly
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/jetpack/compose/state
+https://kotlinlang.org
+
+Learnings / Outcomes
+Through this session, I gained a better understanding of how to connect UI components with application logic. I learned how to handle user input, button actions, and dynamic UI updates using Jetpack Compose.
+
+I also improved my knowledge of Kotlin programming, especially in writing functions, using conditions, and managing application behavior. This session helped me understand how interactive Android applications are developed and how user actions trigger changes in the interface.
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kot;in
+Android studio
+Cloud access control
+
+========== CELL BEGIN ==========
+18th Mar 2026
+What I Worked On – Work Summary
+On this day, I continued my practical learning by implementing UI components using Jetpack Compose and strengthening my understanding of Android app architecture. The focus was on applying the theoretical concepts learned previously into actual UI development. I worked on creating different UI layouts using composable functions such as Column, Row, and Box, which help in structuring the user interface efficiently. I experimented with arranging elements, managing spacing, and aligning components to build visually structured screens. I also explored navigation concepts in Android applications, understanding how users move between different screens. This included studying how composable functions can be linked together to create a seamless user flow within the app. 
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://kotlinlang.org
+https://developer.android.com/kotlin
+https://developer.android.com/jetpack/compose/layouts
+
+Learnings / Outcomes
+Successfully created UI layouts using Jetpack Compose components - Learned how to structure UI using Column, Row, and Box layouts - Gained understanding of navigation flow between screens - Explored how to integrate AI‑based responses into app UI - Improved understanding of UI alignment, spacing, and design consistency - Learned best practices for writing clean and modular Compose code - Strengthened problem‑solving skills in UI development
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining 
+
+Skills Used
+Android Studio
+Kotlin
+Layout Design
+UI/UX
+
+========== CELL BEGIN ==========
+19th Mar 2026
+What I Worked On – Work Summary
+-Began working on assigned Google Cloud codelabs related to the AntiGravity framework. -Completed initial theoretical modules covering: -Agent-based modeling concepts -Overview of AntiGravity framework -Introduction to Gemini AI usage -Understood how AI tools can generate backend code (Python/Flask) with minimal manual effort.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://codelabs.developers.google.com/ https://ai.google.dev/
+
+Learnings / Outcomes
+-Gained conceptual understanding of agent-based AI systems. -Learned how Gemini AI can assist in development workflows.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining 
+
+Skills Used
+Intelligent Machines
+ Natural language processing
+
+========== CELL BEGIN ==========
+20th Mar 2026
+
+What I Worked On – Work Summary
+-Continued working on remaining theoretical and guided codelabs. -Explored: --AntiGravity framework setup --AI-assisted code generation workflows --Basic project structures for AI-based applications -Prepared for final implementation by understanding required tools and APIs..
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://codelabs.developers.google.com/ https://cloud.google.com/
+https://.com/jetpack/compose/designsystems/material3
+
+Learnings / Outcomes
+-Strengthened understanding of AI-assisted development pipelines. -Learned how multiple APIs and services integrate in cloud-based projects.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Intelligent Machines 
+Cloud access control
+
+========== CELL BEGIN ==========
+23ST Mar 2026
+
+What I Worked On – Work Summary
+-Attended a session focused on understanding upcoming internship projects and their real-world relevance. -Explored the first project: SpendSense – Smart Expense Manager App, which focuses on tracking income, expenses, and financial insights. -Understood key components of the project including: -Expense tracking and categorization -Budget management and alerts -Analytics dashboards with charts (pie/bar graphs) -Local database integration using Room -Learned about system architecture using MVVM pattern (Model–View–ViewModel) and how data flows from UI to database. -Discussed application scope, target users, and future AI enhancements such as predictive analysis. -Understood project deliverables including wireframes, functional UI, APK, and documentation.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/ https://developer.android.com/jetpack/compose
+
+Learnings / Outcomes
+-Learned how real-world apps are structured from idea to implementation. -Understood importance of defining scope, features, and user flow before development. -Gained clarity on Android architecture (MVVM + Room database).
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Database Design 
+Android studio
+Data Modeling
+
+========== CELL BEGIN ==========
+24th Mar 2026
+
+What I Worked On – Work Summary
+-Continued session on project insights focusing on the second project: -Employee Performance Tracker – Workforce Management App. -Understood how the app is designed to: -Track employee tasks and performance -Manage attendance and productivity metrics -Provide analytics dashboards for performance evaluation Learned about key features: --Employee profile management --Task assignment and status tracking --Performance rating system (quality, timeliness, communication, etc.) --Analytical insights (top performers, trends, charts) -Studied structured database schema involving entities like Employee, Task, Performance, and Attendance. -Understood project planning strategy using a 6-week development roadmap, including UI development, database integration, testing, and final deployment. -Learned how to divide roles within a team (UI, database, integration) and manage work efficiently.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/ 
+https://kotlinlang.org/
+
+Learnings / Outcomes
+-Learned how enterprise-level apps handle structured data and analytics. -Understood importance of modular development and role distribution in teams. -Gained clarity on building scalable and maintainable applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Database Design
+Android studio
+Kotlin
+
+========== CELL BEGIN ==========
+25ST Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on understanding the Android Activity Lifecycle and its role in building stable applications. -Studied the full lifecycle flow including:onCreate(), onStart(), onResume(),onPause(), onStop(), onDestroy() -Used Logcat logging to track lifecycle method execution in real time during different user actions such as: -Observed how configuration changes (like screen rotation) trigger activity destruction and recreation. -Identified the issue of state loss, where UI data resets when the activity is recreated. -Implemented a solution using rememberSaveable in Jetpack Compose to persist UI state across recompositions and configuration changes. -Understood how proper lifecycle handling and state management prevent crashes and ensure a smooth user experience.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/guide/components/activities/activity-lifecycle https://developer.android.com/jetpack/compose/state
+
+Learnings / Outcomes
+Gained a clear understanding of how Android manages app states internally. Learned how lifecycle mismanagement can lead to bugs and data loss. Understood practical state handling using rememberSaveable in Compose.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+
+========== CELL BEGIN ==========
+26 th Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on implementing MVVM architecture in Jetpack Compose for a game-based Android application. -Refactored the application by moving all business logic (word generation, score handling, validation) from UI into a ViewModel. -Implemented StateFlow to manage UI state reactively using a single source of truth (GameUiState). -Applied unidirectional data flow: -UI → ViewModel → State → UI -Fixed input handling issues by properly using mutableStateOf for state updates. -Resolved UI inconsistencies such as incorrect word count display (0/10 issue). -Ensured dynamic UI updates based on user actions like submit and skip. -Improved separation of concerns between UI and logic for better scalability and maintainability.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-1
+
+Learnings / Outcomes
+-Learned how to structure Android apps using MVVM architecture. -Understood importance of a single source of truth for state management. -Gained experience with StateFlow for reactive UI updates. -Improved ability to build scalable and maintainable applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin
+ Android Studio 
+Data modeling
+
+========== CELL BEGIN ==========
+27ST Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on understanding the Android Activity Lifecycle and its role in building stable applications. -Studied the full lifecycle flow including:onCreate(), onStart(), onResume(),onPause(), onStop(), onDestroy() -Used Logcat logging to track lifecycle method execution in real time during different user actions such as: -Observed how configuration changes (like screen rotation) trigger activity destruction and recreation. -Identified the issue of state loss, where UI data resets when the activity is recreated. -Implemented a solution using rememberSaveable in Jetpack Compose to persist UI state across recompositions and configuration changes. -Understood how proper lifecycle handling and state management prevent crashes and ensure a smooth user experience.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/guide/components/activities/activity-lifecycle https://developer.android.com/jetpack/compose/state
+
+Learnings / Outcomes
+Gained a clear understanding of how Android manages app states internally. Learned how lifecycle mismanagement can lead to bugs and data loss. Understood practical state handling using rememberSaveable in Compose.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+
+========== CELL BEGIN ==========
+28 th Mar 2026
+
+What I Worked On – Work Summary
+-Continued working on unit testing for Android applications, focusing on defining a proper test strategy for ViewModel and StateFlow in the Unscramble app. -Implemented structured unit tests targeting ViewModel logic and reactive state updates using StateFlow. -Categorized test cases into three key scenarios: -Success path – correct behavior under valid inputs -Error path – handling invalid inputs and edge failures -Boundary cases – validating initial states and limit conditions -Understood how JUnit executes tests in isolation by creating a new instance for each test method, preventing shared state issues. -Used code coverage tools to analyze tested and untested parts of the application logic. -Reinforced the importance of writing tests alongside feature development for long-term application stability.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/codelabs/basic-android-kotlin-compose-test-viewmodel#0
+
+Learnings / Outcomes
+-Learned how to design a proper test strategy, not just write tests. -Gained deeper understanding of testing reactive state using StateFlow. -Understood the importance of test isolation and reliability. -Learned how code coverage helps identify gaps in testing. 
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin 
+Android Studio 
+Verification & Validations
+
+========== CELL BEGIN ==========
+30 th Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on building a multi-screen Android application using Jetpack Compose. -Structured the application using MVVM architecture, with ViewModel managing UI state and business logic. -Applied unidirectional data flow by handling user interactions through callback functions instead of tightly coupling UI with navigation logic. -Managed back stack navigation to ensure smooth transitions between screens. -Implemented dynamic AppBar updates based on the current screen state. -Added cancel/reset functionality to clear user selections and restart the flow. -Integrated Android Intent system (ShareSheet) to allow users to share order details externally. -Tested application flow across multiple screens to ensure correct state propagation and navigation behavior.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-2#codelab
+
+Learnings / Outcomes
+-Learned how to implement multi-screen navigation in Compose. -Understood how ViewModel manages shared state across screens. -Gained experience with real-world app architecture (MVVM + navigation). -Learned how to integrate system-level features like Android intents for sharing data.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI
+
+Skills Used
+Android Studio
+ Kotlin
+Data Modeling
+
+========== CELL BEGIN ==========
+31st  Mar 2026
+
+What I Worked On – Work Summary
+-Completed a codelab focused on building a fully adaptive Android application using Jetpack Compose.
+-Implemented responsive UI design to support multiple device types including phones, tablets, and large screens.
+-Used WindowSizeClass to dynamically adjust UI layouts based on screen size.
+-Applied state-driven navigation (without NavController) to manage screen transitions efficiently.
+-Structured the app using MVVM architecture, ensuring separation of UI and business logic.
+-Designed list-only and list-detail layouts to optimize content display across different devices.
+-Ensured consistent user experience by efficiently utilizing available screen space and adjusting layouts dynamically.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-3
+
+Learnings / Outcomes
+-learned how to build responsive and adaptive UI systems in Android.
+-understood how to design apps that scale across different screen sizes.
+-gained experience with WindowSizeClass and adaptive navigation patterns.
+-improved understanding of modern Android design principles for real-world applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin 
+Android Studio 
+Verification & Validations
+Data Modeling
+
+========== CELL BEGIN ==========
+1st  Apr 2026
+
+What I Worked On – Work Summary
+-Implemented Kotlin Coroutines in a Race Tracker app to convert sequential logic into concurrent execution.
+-Developed a suspend function using delay() for non-blocking progress updates.
+-Used LaunchedEffect to trigger coroutines from Compose and launch for parallel execution.
+-Applied structured concurrency to manage multiple tasks efficiently.
+-Tested coroutine behavior using runTest and advanceTimeBy for time-based validation.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/courses/pathways/android-basics-compose-unit-5-pathway-1
+
+Learnings / Outcomes
+-Learned how to use coroutines for asynchronous and parallel execution.
+-Understood difference between sequential vs concurrent programming.
+-Gained experience integrating coroutines with Compose lifecycle (LaunchedEffect).
+-Learned how to test asynchronous logic effectively using coroutine testing tools.
+-Improved ability to build smooth, non-blocking, and responsive applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Android Studio
+ Kotlin
+Data Modeling
+Verification & Validations
+
+========== CELL BEGIN ==========
+2nd  Apr2026
+
+What I Worked On – Work Summary
+-Implemented API integration in an Android app using Retrofit and kotlinx.serialization to fetch Mars rover data. -Configured internet permissions and built the data layer for network communication. -Used coroutines in ViewModel to perform asynchronous API calls without blocking the UI. -Managed UI states (Loading, Success, Error) to handle network responses effectively. -Updated Compose UI to react dynamically based on API results.
+
+Hours Worked
+7.0 Hours
+
+Show Your Work (Reference Links)
+https://developer.android.com/codelabs/basic-android-kotlin-compose-getting-data-internet
+
+Learnings / Outcomes
+-Learned how to integrate external APIs into Android apps. -Understood asynchronous data fetching using coroutines. -Gained experience handling network states in UI. -Improved ability to build dynamic, data-driven applications.
+
+Blockers / Risks
+There were no major technical blockers today. The main challenge was selecting the most suitable layout structure and UI components to keep the interface simple while maintaining good usability.
+
+Skills Used
+Kotlin
+Android Studio 
+Data modeling
+
