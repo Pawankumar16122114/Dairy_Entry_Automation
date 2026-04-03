@@ -3,7 +3,7 @@
 
   <!-- Animated Typing SVG -->
   <a href="https://github.com/Readme-Workflows/Readme-Icons">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=0052FF&center=true&vCenter=true&width=435&lines=Parse+Word+Document+Entries+📝;Selenium+Web+Automation+🤖;Bypass+React+State+Blockers+⚡;Auto-Fill+VTU+Students+Portal+✅" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=0052FF&center=true&vCenter=true&width=450&lines=Parse+Word+Document+Entries+%F0%9F%93%9D;Selenium+Web+Automation+%F0%9F%A4%96;Bypass+React+State+Blockers+%E2%9A%A1;Auto-Fill+VTU+Students+Portal+%E2%9C%85" alt="Typing SVG" />
   </a>
   <br/>
 
